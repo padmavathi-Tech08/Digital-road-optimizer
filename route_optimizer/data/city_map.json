@@ -1,0 +1,35 @@
+{
+    "roads":[
+
+        {
+            "source":"College",
+            "destination":"Bus Stand",
+            "distance":4
+        },
+
+        {
+            "source":"College",
+            "destination":"Hospital",
+            "distance":2
+        },
+
+        {
+            "source":"Bus Stand",
+            "destination":"Railway Station",
+            "distance":5
+        },
+
+        {
+            "source":"Hospital",
+            "destination":"Shopping Mall",
+            "distance":3
+        },
+
+        {
+            "source":"Railway Station",
+            "destination":"Shopping Mall",
+            "distance":6
+        }
+
+    ]
+}
